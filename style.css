@@ -1,0 +1,209 @@
+/* =========================================================
+   Sworup Kharel - Portfolio Stylesheet
+   Color palette, typography, and responsive layout (Flexbox/Grid)
+   ========================================================= */
+
+/* ---- Reset-ish basics ---- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---- Color palette & base typography ----
+   Primary:    #1F3A5F (dark navy - headings, header background)
+   Secondary:  #2E6F95 (steel blue - links, accents)
+   Background: #F7F9FB (light gray-blue - page background)
+   Surface:    #FFFFFF (white - content cards)
+   Text:       #2C2C2C (near-black - body text)
+*/
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background-color: #F7F9FB;
+    color: #2C2C2C;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1F3A5F;
+}
+
+a {
+    color: #2E6F95;
+    text-decoration: none;
+}
+
+a:hover,
+a:focus {
+    text-decoration: underline;
+}
+
+/* ---- Header & Navigation (Flexbox) ---- */
+header {
+    background-color: #1F3A5F;
+    color: #FFFFFF;
+    padding: 1.5rem 2rem;
+}
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+header nav a {
+    color: #E8EEF4;
+    font-weight: bold;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+header nav a:hover,
+header nav a:focus {
+    color: #FFFFFF;
+    border-bottom: 2px solid #2E6F95;
+    text-decoration: none;
+}
+
+/* ---- Main content wrapper ---- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+section {
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    border-bottom: 3px solid #2E6F95;
+    display: inline-block;
+    padding-bottom: 0.25rem;
+    margin-bottom: 1rem;
+}
+
+section h3 {
+    margin: 1rem 0 0.5rem;
+}
+
+/* ---- About section ---- */
+#about img {
+    border-radius: 6px;
+    float: left;
+    margin: 0 1.5rem 1rem 0;
+}
+
+#about p {
+    margin-bottom: 1rem;
+}
+
+/* Skills list laid out as a responsive grid */
+#about dl {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem 2rem;
+    clear: both;
+    padding-top: 0.5rem;
+}
+
+#about dt {
+    font-weight: bold;
+    color: #1F3A5F;
+}
+
+#about dd {
+    color: #444444;
+    font-size: 0.95rem;
+}
+
+/* ---- Projects section ---- */
+#projects ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+#projects li {
+    background-color: #F7F9FB;
+    border: 1px solid #E0E6EC;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+#projects article {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed #E0E6EC;
+}
+
+/* ---- Contact section ---- */
+#contact ul {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+#contact li {
+    margin-bottom: 0.5rem;
+}
+
+/* ---- Footer ---- */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1F3A5F;
+    color: #E8EEF4;
+    font-size: 0.9rem;
+}
+
+/* =========================================================
+   Responsive / Mobile-friendly media queries
+   ========================================================= */
+@media (max-width: 768px) {
+    main {
+        padding: 1rem;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+
+    #projects ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem;
+        text-align: center;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+        align-items: center;
+    }
+
+    #about img {
+        float: none;
+        display: block;
+        margin: 0 auto 1rem;
+    }
+
+    #about dl {
+        grid-template-columns: 1fr;
+    }
+}
