@@ -1,12 +1,3 @@
-# Sworup-Portfolio
-Description:
-A single-page personal portfolio built with semantic HTML5. This project showcases my background as an aspiring full-stack developer with a focus on cybersecurity, using only browser-default styling with no CSS.
-Features
+#Sworup-Portfolio
 
-Semantic HTML5 structure (header, nav, main, section, article, footer)
-About section with a definition list (dl, dt, dd) of skills
-Projects section with a list (ul, li) of featured projects and a dedicated article for the Home SOC Lab
-Contact section with mail and LinkedIn links (a href="mailto:...")
-
-Live Preview
-Open index.html in your browser to view the page.
+A single-page personal portfolio built with semantic HTML5 and styled with an external CSS stylesheet using Flexbox and Grid for a responsive, mobile-friendly layout. Showcases my background as an aspiring full-stack developer with a focus on cybersecurity. Includes an About section with skills, a Projects section with featured work and a Home SOC Lab writeup, and a Contact section with email and LinkedIn links.
